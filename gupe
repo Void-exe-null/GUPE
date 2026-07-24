@@ -53,7 +53,7 @@ stats)
 
 info)
 
-    bash "$ROOT/commands/info.sh"
+    bash "$ROOT/commands/info.sh" "$2"
 
     ;;
 *)
