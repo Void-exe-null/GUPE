@@ -26,4 +26,4 @@ system optimized for daily use and gaming.
 Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/GUPE.git
+git clone https://github.com/Void-exe-null/GUPE.git
