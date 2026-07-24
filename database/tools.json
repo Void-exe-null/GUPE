@@ -1,0 +1,29 @@
+{
+  "web": [
+    {
+      "name": "sqlmap",
+      "manager": "pacman",
+      "package": "sqlmap"
+    },
+    {
+      "name": "nikto",
+      "manager": "pacman",
+      "package": "nikto"
+    },
+    {
+      "name": "gobuster",
+      "manager": "pacman",
+      "package": "gobuster"
+    },
+    {
+      "name": "ffuf",
+      "manager": "go",
+      "package": "github.com/ffuf/ffuf/v2@latest"
+    },
+    {
+      "name": "feroxbuster",
+      "manager": "cargo",
+      "package": "feroxbuster"
+    }
+  ]
+}

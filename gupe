@@ -1,0 +1,78 @@
+#!/usr/bin/env bash
+
+SCRIPT="$(readlink -f "$0")"
+ROOT="$(dirname "$SCRIPT")"
+
+source "$ROOT/lib/core.sh"
+
+case "$1" in
+
+install)
+
+    bash "$ROOT/commands/install.sh"
+
+;;
+
+verify)
+
+    bash "$ROOT/commands/verify.sh"
+
+;;
+
+update)
+
+    bash "$ROOT/commands/update.sh"
+
+;;
+
+gaming)
+
+    bash "$ROOT/commands/gaming.sh" "$2"
+
+;;
+
+labs)
+
+    bash "$ROOT/commands/labs.sh"
+
+;;
+
+
+doctor)
+
+    bash "$ROOT/commands/doctor.sh"
+
+;;
+
+stats)
+
+    bash "$ROOT/commands/stats.sh"
+
+;;
+
+
+info)
+
+    bash "$ROOT/commands/info.sh"
+
+    ;;
+*)
+
+echo ""
+
+echo "GUPE v3.1"
+
+echo "Usage:"
+
+echo "gupe install"
+echo "gupe verify"
+echo "gupe doctor"
+echo "gupe update"
+echo "gupe stats"
+echo "gupe info TOOL"
+echo "gupe gaming on"
+echo "gupe gaming off"
+echo "gupe labs"
+;;
+
+esac

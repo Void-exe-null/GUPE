@@ -1,0 +1,21 @@
+# Logs
+logs/
+
+# Temporary files
+*.tmp
+*.log
+
+# Python cache
+__pycache__/
+
+# Compiled binaries
+*.bin
+
+# User-installed tools
+tools/
+
+# Personal wordlists
+wordlists/
+
+# Editor files
+*.swp
